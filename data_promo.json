@@ -1,0 +1,26 @@
+{
+  "REALESE10": {
+    "diskon": "10%",
+    "kuota": 2,
+    "exp": "20/07/2026",
+    "sudah_dipakai": [],
+    "kode": "REALESE10",
+    "nilai_diskon": 10
+  },
+  "TERBATAS": {
+    "kode": "TERBATAS",
+    "diskon": "10%",
+    "nilai_diskon": 10,
+    "kuota": 1,
+    "exp": "20/07/2026",
+    "sudah_dipakai": []
+  },
+  "POKE5": {
+    "kode": "POKE5",
+    "diskon": "5%",
+    "nilai_diskon": 5,
+    "kuota": 3,
+    "exp": "20/07/2026",
+    "sudah_dipakai": []
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "users": {
+    "gio": {
+      "saldo": 220,
+      "telegram_chat_id": "7797473579"
+    },
+    "rendy": {
+      "saldo": 100003001000012008,
+      "telegram_chat_id": "7616674575"
+    },
+    "turun": {
+      "saldo": 0
+    },
+    "nexusid": {
+      "saldo": 999999999
+    },
+    "###10": {
+      "saldo": 639,
+      "spin_tokens": 0
+    },
+    "kamunanya": {
+      "saldo": 90,
+      "spin_tokens": 0
+    },
+    "tesuserban": {
+      "saldo": 0
+    },
+    "rahasia": {
+      "saldo": 11000,
+      "spin_tokens": 78
+    },
+    "LitzzTesting": {
+      "saldo": 0
+    },
+    "jembut": {
+      "saldo": 0
+    },
+    "dangdang666": {
+      "saldo": 10,
+      "spin_tokens": 0
+    },
+    "ziple": {
+      "saldo": 0
+    },
+    "123tos": {
+      "saldo": 0
+    },
+    "test user": {
+      "saldo": 649,
+      "spin_tokens": 9
+    },
+    "testuser2": {
+      "saldo": 6840,
+      "spin_tokens": 9
+    },
+    "testkp": {
+      "saldo": 117,
+      "spin_tokens": 6
+    }
+  },
+  "chat_links": {},
+  "chat_states": {},
+  "deposit_requests": []
+}
